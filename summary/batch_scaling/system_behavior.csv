@@ -1,0 +1,7 @@
+model,batch,threads,cpu_percent,ram_kb
+mobilenet,1,4,371,47152
+mobilenet,2,4,346,52624
+mobilenet,4,4,327,60224
+mobilenet,8,4,310,77328
+mobilenet,16,4,296,111732
+mobilenet,32,4,291,180640
